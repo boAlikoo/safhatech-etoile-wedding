@@ -1,0 +1,194 @@
+@import "tailwindcss";
+
+/*
+  ÉTOILE styles. Colors and fonts come from src/data/theme.json as CSS variables:
+  --primary midnight, --secondary charcoal, --accent champagne, --coral muted rose,
+  --background ivory, --surface, --text, --border, --headingFont, --bodyFont, --arabicFont.
+  Champagne is kept to hairlines, the star, times and small labels.
+*/
+:root {color-scheme:light;scroll-behavior:smooth;scroll-padding-top:4.5rem}
+.site {--ink-light:#F5F0E7;--muted-light:#C9C3B8;background:var(--background);color:var(--text);font:400 1rem/1.7 var(--bodyFont);min-height:100vh}
+[dir=rtl] .site {font-family:var(--arabicFont);font-size:1.05rem}
+.shell {width:min(calc(100% - var(--gutter) * 2),var(--contentWidth));margin-inline:auto}
+h1,h2,h3 {margin:0;font-family:var(--headingFont);font-weight:400;line-height:1.08;color:inherit}
+[dir=rtl] :is(h1,h2,h3) {font-family:var(--arabicFont);font-weight:700;line-height:1.35}
+h2 {font-size:clamp(2.1rem,5vw,3.6rem);letter-spacing:-.01em}
+p {margin:0}
+img {display:block;max-width:100%}
+button {cursor:pointer}
+a {color:inherit}
+:focus-visible {outline:2px solid var(--coral);outline-offset:4px}
+[dir=rtl] .direction {transform:scaleX(-1)}
+.skip {position:fixed;z-index:20;inset:1rem auto auto 1rem;transform:translateY(-200%);background:var(--primary);color:var(--ink-light);padding:.6rem .9rem}
+.skip:focus {transform:none}
+.eyebrow {font-family:var(--bodyFont);font-size:.78rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--coral)}
+[dir=rtl] .eyebrow {font-family:var(--arabicFont);letter-spacing:0;font-size:.95rem}
+.star {width:.8rem;height:.8rem;fill:var(--accent);flex:none}
+.section {padding-block:clamp(4rem,9vw,7.5rem)}
+.section-title {margin-block:.6rem 2.4rem}
+
+/* Buttons: square-edged, quiet, with a champagne outline on dark bands. */
+.button {@apply inline-flex items-center justify-center gap-2;min-height:48px;padding:.7rem 1.5rem;border:1px solid transparent;font-weight:600;font-size:.86rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background-color .2s,color .2s,border-color .2s}
+[dir=rtl] .button {letter-spacing:0;font-size:1rem}
+.button svg {flex:none}
+.button.champagne {border-color:var(--accent);color:var(--ink-light)}
+.button.champagne:hover {background:var(--accent);color:var(--primary)}
+.button.outline {border-color:var(--text);color:var(--text)}
+.button.outline:hover {background:var(--text);color:var(--background)}
+.button.primary {background:var(--primary);color:var(--ink-light)}
+.button.primary:hover {background:var(--secondary)}
+.button.secondary {border-color:var(--border);color:var(--text);background:transparent}
+.button.secondary:hover {border-color:var(--text)}
+.button.cream {background:var(--accent);color:var(--primary)}
+.button.cream:hover {background:var(--ink-light)}
+.icon-button {display:grid;place-items:center;min-width:44px;min-height:44px;color:inherit}
+.actions {display:flex;flex-wrap:wrap;gap:.6rem}
+
+/* Header: a slim midnight bar with the monogram. */
+.topbar {position:sticky;top:0;z-index:10;background:var(--primary);color:var(--ink-light);border-bottom:1px solid rgb(213 189 145 / 25%)}
+.header-inner {display:flex;align-items:center;justify-content:space-between;gap:.8rem;min-height:64px;position:relative}
+.monogram {font-family:var(--headingFont);font-size:1.35rem;letter-spacing:.12em;color:var(--accent);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+[dir=rtl] .monogram {font-family:var(--arabicFont);letter-spacing:0}
+.monogram img {height:36px;width:auto}
+.navigation {display:none}
+.navigation.expanded {display:grid;position:absolute;inset:100% calc(var(--gutter) * -1) auto;padding:.6rem var(--gutter) 1.2rem;background:var(--primary);border-bottom:1px solid rgb(213 189 145 / 25%)}
+.navigation a {display:flex;align-items:center;min-height:48px;text-decoration:none;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase}
+[dir=rtl] .navigation a {letter-spacing:0;font-size:1rem}
+.navigation a:hover {color:var(--accent)}
+.header-actions {display:flex;align-items:center;gap:.2rem}
+.language {display:inline-flex;gap:.35rem;align-items:center;min-height:44px;padding-inline:.5rem;font-size:.8rem;letter-spacing:.16em;color:var(--muted-light)}
+.language .active {color:var(--accent)}
+
+/* Opening: the couple's photograph behind the names. */
+.hero {position:relative;isolation:isolate;min-height:min(92vh,56rem);display:grid;align-items:end;color:var(--ink-light);background:var(--primary);overflow:hidden}
+.hero-photo {position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:40% center;opacity:.82}
+/* A dark scrim under the text keeps the names readable over any photograph. */
+.hero::after {content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgb(17 19 24 / 92%) 8%,rgb(17 19 24 / 30%) 58%,rgb(17 19 24 / 12%)),linear-gradient(to right,rgb(17 19 24 / 62%),transparent 62%)}
+[dir=rtl] .hero::after {background:linear-gradient(to top,rgb(17 19 24 / 92%) 8%,rgb(17 19 24 / 30%) 58%,rgb(17 19 24 / 12%)),linear-gradient(to left,rgb(17 19 24 / 62%),transparent 62%)}
+.hero-copy {padding-block:7rem clamp(3rem,7vw,5.5rem);display:grid;justify-items:start;gap:1rem}
+.hero .eyebrow {color:var(--accent)}
+.hero h1 {font-size:clamp(3.6rem,12vw,9rem);line-height:.95;letter-spacing:-.02em}
+[dir=rtl] .hero h1 {line-height:1.25;letter-spacing:0}
+.hero-message {font-size:clamp(1.05rem,2.2vw,1.35rem);max-width:34ch;color:#E9E3D8}
+.hero-date {display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;padding-block:.9rem;border-block:1px solid rgb(213 189 145 / 40%);font-size:.92rem;letter-spacing:.08em;color:var(--ink-light)}
+[dir=rtl] .hero-date {letter-spacing:0}
+.hero-copy .button {margin-top:.6rem}
+
+/* Countdown: four large numerals on midnight, separated by hairlines. */
+.countdown-band {background:var(--primary);color:var(--ink-light);padding-block:2.4rem 2.8rem;border-top:1px solid rgb(213 189 145 / 18%);text-align:center}
+.countdown-band .eyebrow {color:var(--accent)}
+.countdown {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:1.2rem auto 0;max-width:44rem}
+.countdown div {display:grid;gap:.2rem;padding-inline:.4rem}
+.countdown div + div {border-inline-start:1px solid rgb(213 189 145 / 30%)}
+.countdown dd {margin:0;font-family:var(--headingFont);font-size:clamp(2.4rem,8vw,4.4rem);line-height:1;font-variant-numeric:lining-nums tabular-nums}
+[dir=rtl] .countdown dd {font-family:var(--arabicFont)}
+.countdown dt {font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-light)}
+[dir=rtl] .countdown dt {letter-spacing:0;font-size:.95rem}
+.event-started {font-family:var(--headingFont);font-size:1.6rem;color:var(--accent)}
+
+/* Story: editorial portrait and text on ivory. */
+.story-grid {display:grid;gap:2.4rem;align-items:center}
+.story-photo {margin:0;position:relative}
+.story-photo .photo {width:100%;aspect-ratio:4 / 5;object-fit:cover}
+.story-photo::after {content:'';position:absolute;inset:1rem -1rem -1rem 1rem;z-index:-1;border:1px solid var(--accent)}
+[dir=rtl] .story-photo::after {inset:1rem 1rem -1rem -1rem}
+.story-copy {display:grid;gap:1.1rem;max-width:36rem}
+.lead {font-size:clamp(1.08rem,1.8vw,1.25rem);line-height:1.8}
+.signature {font-family:var(--headingFont);font-style:italic;font-size:1.6rem;color:var(--coral)}
+[dir=rtl] .signature {font-family:var(--arabicFont);font-style:normal}
+
+/* Schedule: midnight band with champagne times. */
+.schedule {background:var(--primary);color:var(--ink-light)}
+.schedule .eyebrow {color:var(--accent)}
+.timeline {list-style:none;margin:0;padding:0;border-top:1px solid rgb(213 189 145 / 30%)}
+.timeline li {display:grid;grid-template-columns:minmax(0,7rem) minmax(0,1fr);gap:1.2rem;padding-block:1.4rem;border-bottom:1px solid rgb(213 189 145 / 30%)}
+.timeline .time {font-family:var(--headingFont);font-size:1.4rem;color:var(--accent);line-height:1.2}
+[dir=rtl] .timeline .time {font-family:var(--arabicFont)}
+.timeline h3 {display:flex;align-items:center;gap:.6rem;font-size:clamp(1.5rem,3vw,2rem)}
+.timeline h3 svg {color:var(--accent)}
+.timeline p {color:var(--muted-light);margin-top:.25rem}
+
+/* Venue: full-width photograph with an ivory card overlapping it. */
+.venue {padding-top:0}
+.venue-photo {width:100%;height:clamp(18rem,52vw,34rem);object-fit:cover}
+.venue-card-wrap {position:relative;margin-top:clamp(-6rem,-9vw,-3rem)}
+.venue-card {display:grid;gap:.9rem;max-width:42rem;padding:clamp(1.5rem,4vw,3rem);background:var(--background);border-top:2px solid var(--accent)}
+.venue-location {font-size:.86rem;letter-spacing:.2em;text-transform:uppercase;color:var(--coral)}
+[dir=rtl] .venue-location {letter-spacing:0;font-size:1rem}
+.details {display:grid;gap:.9rem;margin:.6rem 0 .4rem;padding-top:1rem;border-top:1px solid var(--border)}
+.details div {display:grid;gap:.1rem;align-content:start}
+.details dt {font-size:.74rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--coral)}
+[dir=rtl] .details dt {letter-spacing:0;font-size:.95rem}
+.details dd {margin:0}
+.venue-card .button {justify-self:start}
+.guest-info {display:grid;gap:.5rem;padding-block:2rem}
+
+/* Gallery */
+.gallery-section {background:var(--surface)}
+.gallery-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.gallery-grid button {display:block;overflow:hidden;padding:0}
+.gallery-grid .photo {width:100%;aspect-ratio:1;object-fit:cover;transition:transform .6s ease}
+.gallery-grid button:hover .photo {transform:scale(1.04)}
+.gallery-controls {display:flex;align-items:center;justify-content:center;gap:.6rem;text-align:center}
+
+/* RSVP: shared form on a midnight band. */
+.rsvp-band {background:var(--primary);color:var(--ink-light);padding-block:clamp(4rem,9vw,7rem)}
+.rsvp-grid {display:grid;gap:2rem}
+.rsvp-intro {display:grid;gap:.9rem;align-content:start}
+.rsvp-intro h2 {color:var(--ink-light)}
+.rsvp-intro > p {font-size:1.1rem;color:#E9E3D8}
+.rsvp-intro .rsvp-help {font-size:.92rem;color:var(--muted-light);max-width:40ch}
+.rsvp-form {display:grid;gap:1.1rem;padding:clamp(1.2rem,3vw,2rem);border:1px solid rgb(213 189 145 / 35%)}
+.rsvp-form > label,.rsvp-form legend {font-weight:600;font-size:.92rem;letter-spacing:.04em}
+.rsvp-form fieldset {border:0;margin:0;padding:0}
+.rsvp-form :is(input:not([type=radio]),textarea,select),.draft {display:block;width:100%;min-height:48px;background:transparent;color:var(--ink-light);border:0;border-bottom:1px solid rgb(245 240 231 / 45%);padding:.6rem .1rem;margin-top:.25rem;font:inherit;font-weight:400}
+.rsvp-form select option {color:var(--text)}
+.rsvp-form :is(input,textarea,select):focus {outline:none;border-bottom-color:var(--accent)}
+.rsvp-form textarea,.draft {resize:vertical}
+.draft {color:var(--text);border:1px solid var(--border);padding:.75rem}
+.decisions {display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.5rem}
+.decisions label {display:inline-flex;gap:.55rem;align-items:center;min-height:48px;padding:.3rem 1rem;border:1px solid rgb(245 240 231 / 35%);cursor:pointer}
+.decisions label:has(input:checked) {border-color:var(--accent);color:var(--accent)}
+.decisions input {width:18px;height:18px;accent-color:var(--accent)}
+.rsvp-band :focus-visible {outline-color:var(--accent)}
+.error {display:block;color:#F2C9B8;font-size:.88rem;margin-top:.3rem}
+.rsvp-form .cream {width:100%;margin-top:.3rem}
+
+/* Footer */
+.footer {background:var(--primary);color:var(--ink-light);text-align:center;padding-block:4rem 3rem;border-top:1px solid rgb(213 189 145 / 18%)}
+.footer .shell {display:grid;justify-items:center;gap:.7rem}
+.closing {font-family:var(--headingFont);font-style:italic;font-size:1.3rem;color:var(--muted-light)}
+[dir=rtl] .closing {font-family:var(--arabicFont);font-style:normal}
+.footer-names {font-family:var(--headingFont);font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.1}
+[dir=rtl] .footer-names {font-family:var(--arabicFont);font-weight:700}
+.footer-date {font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent)}
+[dir=rtl] .footer-date {letter-spacing:0;font-size:1rem}
+.footer a {display:inline-flex;align-items:center;min-height:44px}
+
+/* Dialogs (RSVP review and gallery viewer) */
+body:has(dialog[open]) {overflow:hidden}
+.dialog {width:min(100% - 1.25rem,44rem);max-height:calc(100dvh - 1.25rem);margin:auto;background:var(--background);color:var(--text);border:1px solid var(--border);padding:0}
+.dialog::backdrop {background:rgb(17 19 24 / 78%)}
+.dialog-inner {padding:1.2rem;display:grid;gap:.8rem}
+.dialog-heading {display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.dialog-heading h2 {font-size:clamp(1.6rem,4vw,2.4rem)}
+.dialog .viewer-photo {width:100%;max-height:68dvh;object-fit:contain;background:var(--primary)}
+.dialog :focus-visible {outline-color:var(--primary)}
+
+@media (min-width:700px) {
+  .gallery-grid {grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+  .story-grid {grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(3rem,7vw,6rem)}
+  .timeline li {grid-template-columns:minmax(0,10rem) minmax(0,1fr);gap:2rem;padding-block:1.7rem}
+  .details {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .rsvp-grid {grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+}
+@media (min-width:960px) {
+  .menu-button {display:none}
+  .navigation,.navigation.expanded {display:flex;position:static;gap:2rem;padding:0;border:0;background:none}
+  .hero-copy {padding-bottom:6.5rem}
+}
+@media (prefers-reduced-motion:reduce) {
+  :root {scroll-behavior:auto}
+  .gallery-grid .photo {transition:none}
+  .gallery-grid button:hover .photo {transform:none}
+}

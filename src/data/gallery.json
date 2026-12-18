@@ -1,0 +1,34 @@
+[
+  {
+    "id": "rings",
+    "src": "/images/rings.webp",
+    "alt": {
+      "en": "Two gold wedding rings on black silk",
+      "ar": "خاتما زواج ذهبيان على حرير أسود"
+    }
+  },
+  {
+    "id": "champagne",
+    "src": "/images/champagne.webp",
+    "alt": {
+      "en": "Champagne poured into a glass",
+      "ar": "شمبانيا تُسكب في كأس"
+    }
+  },
+  {
+    "id": "candlelit-table",
+    "src": "/images/candlelit-table.webp",
+    "alt": {
+      "en": "A long candlelit dinner table at night",
+      "ar": "طاولة عشاء طويلة على ضوء الشموع ليلاً"
+    }
+  },
+  {
+    "id": "first-dance",
+    "src": "/images/first-dance.webp",
+    "alt": {
+      "en": "A close view of a couple’s first dance",
+      "ar": "لقطة قريبة للرقصة الأولى"
+    }
+  }
+]

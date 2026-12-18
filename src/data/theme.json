@@ -1,0 +1,15 @@
+{
+  "primary": "#111318",
+  "secondary": "#35343A",
+  "accent": "#D5BD91",
+  "coral": "#876D68",
+  "background": "#F5F0E7",
+  "surface": "#ECE4D6",
+  "text": "#35343A",
+  "border": "#D8CDBA",
+  "headingFont": "\"Bodoni Moda\", Didot, \"Times New Roman\", serif",
+  "bodyFont": "\"Manrope\", system-ui, sans-serif",
+  "arabicFont": "\"Noto Naskh Arabic\", \"Times New Roman\", serif",
+  "contentWidth": "74rem",
+  "gutter": "clamp(1.25rem,5vw,5rem)"
+}

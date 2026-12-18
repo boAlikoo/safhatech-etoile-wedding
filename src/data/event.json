@@ -1,0 +1,75 @@
+{
+  "id": "maya-adam",
+  "initials": {
+    "en": "M · A",
+    "ar": "م · آ"
+  },
+  "logo": null,
+  "name": {
+    "en": "Maya & Adam",
+    "ar": "مايا وآدم"
+  },
+  "hosts": {
+    "en": "Maya & Adam",
+    "ar": "مايا وآدم"
+  },
+  "type": {
+    "en": "Evening wedding",
+    "ar": "حفل زفاف مسائي"
+  },
+  "heading": {
+    "en": "Together with their families",
+    "ar": "بحضور عائلتيهما"
+  },
+  "message": {
+    "en": "invite you to celebrate their marriage beneath the stars.",
+    "ar": "يدعوانكم للاحتفال بزواجهما تحت النجوم."
+  },
+  "cta": {
+    "en": "Kindly reply",
+    "ar": "أكّدوا حضوركم"
+  },
+  "localDateTime": "2027-09-18T18:30",
+  "timezone": "Asia/Beirut",
+  "pastMessage": {
+    "en": "The celebration has begun.",
+    "ar": "بدأ الاحتفال."
+  },
+  "celebrationTitle": {
+    "en": "Our story",
+    "ar": "حكايتنا"
+  },
+  "celebrationIntro": {
+    "en": "We met on a rainy evening in Beirut, sharing the last free table of a small café. Seven years, two cities and one long-awaited question later, we cannot wait to celebrate with the people who made the journey so beautiful.",
+    "ar": "التقينا في أمسية ماطرة في بيروت، نتقاسم آخر طاولة شاغرة في مقهى صغير. وبعد سبع سنوات ومدينتين وسؤال طال انتظاره، نتوق للاحتفال مع الأشخاص الذين جعلوا هذه الرحلة جميلة."
+  },
+  "rsvpIntro": {
+    "en": "We would be honoured by your presence. Please let us know whether you can join us.",
+    "ar": "يشرّفنا حضوركم. نرجو أن تعلمونا إن كنتم ستشاركوننا."
+  },
+  "closing": {
+    "en": "With love and gratitude,",
+    "ar": "مع المحبّة والامتنان،"
+  },
+  "personalPhoto": {
+    "src": "/images/couple-night.webp",
+    "alt": {
+      "en": "A fictional bride and groom by the water at night, city lights behind them",
+      "ar": "عروسان خياليان قرب الماء ليلاً وأضواء المدينة خلفهما"
+    }
+  },
+  "heroFallback": {
+    "src": "/images/venue-garden.webp",
+    "alt": {
+      "en": "A garden arch glowing with string lights at night",
+      "ar": "قوس في حديقة تضيئه سلاسل الأنوار ليلاً"
+    }
+  },
+  "celebrationPhoto": {
+    "src": "/images/story.webp",
+    "alt": {
+      "en": "A black-and-white photo of a couple embracing beneath trees",
+      "ar": "صورة بالأبيض والأسود لثنائي يتعانق تحت الأشجار"
+    }
+  }
+}

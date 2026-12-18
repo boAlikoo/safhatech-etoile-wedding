@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ceremony",
+    "time": "18:30",
+    "title": {
+      "en": "Ceremony",
+      "ar": "المراسم"
+    },
+    "description": {
+      "en": "Beneath the garden arch",
+      "ar": "تحت قوس الحديقة"
+    },
+    "icon": "rings",
+    "order": 1,
+    "visible": true
+  },
+  {
+    "id": "cocktails",
+    "time": "19:30",
+    "title": {
+      "en": "Cocktail hour",
+      "ar": "حفل الاستقبال"
+    },
+    "description": {
+      "en": "Champagne on the terrace",
+      "ar": "شمبانيا على الشرفة"
+    },
+    "order": 2,
+    "visible": true
+  },
+  {
+    "id": "dinner",
+    "time": "20:30",
+    "title": {
+      "en": "Dinner",
+      "ar": "العشاء"
+    },
+    "description": {
+      "en": "A seated dinner under the lights",
+      "ar": "عشاء على الطاولات تحت الأضواء"
+    },
+    "icon": "dinner",
+    "order": 3,
+    "visible": true
+  },
+  {
+    "id": "dancing",
+    "time": null,
+    "title": {
+      "en": "Music & dancing",
+      "ar": "الموسيقى والرقص"
+    },
+    "description": {
+      "en": "Until the last song",
+      "ar": "حتى آخر أغنية"
+    },
+    "icon": "music",
+    "order": 4,
+    "visible": true
+  }
+]

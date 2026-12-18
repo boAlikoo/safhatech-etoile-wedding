@@ -1,0 +1,34 @@
+{
+  "heading": {
+    "en": "The venue",
+    "ar": "مكان الحفل"
+  },
+  "name": {
+    "en": "The Étoile Gardens",
+    "ar": "حدائق إتوال"
+  },
+  "location": {
+    "en": "Mount Lebanon, Lebanon",
+    "ar": "جبل لبنان، لبنان"
+  },
+  "description": {
+    "en": "A fictional hillside garden with old trees, a lantern-lit arch and an open-air terrace for dinner and dancing.",
+    "ar": "حديقة خيالية على تلّة بأشجار عتيقة وقوس تضيئه الفوانيس وشرفة مكشوفة للعشاء والرقص."
+  },
+  "image": {
+    "src": "/images/venue-garden.webp",
+    "alt": {
+      "en": "A garden arch glowing with string lights at night",
+      "ar": "قوس في حديقة تضيئه سلاسل الأنوار ليلاً"
+    }
+  },
+  "mapsUrl": "",
+  "parking": {
+    "en": "Parking is available at the main gate.",
+    "ar": "يتوفّر موقف للسيارات عند المدخل الرئيسي."
+  },
+  "accessibility": {
+    "en": "The ceremony garden and terrace are step-free.",
+    "ar": "حديقة المراسم والشرفة بلا درجات."
+  }
+}
