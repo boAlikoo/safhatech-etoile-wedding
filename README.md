@@ -34,6 +34,10 @@ There is no RSVP inbox, database or payment. Replies only reach the hosts if a g
 - **Story and schedule:** these are the master's "celebration" section shown as two parts. Both follow `sections.celebration`.
 - **Browser storage:** only the language choice is saved, under `safhatech:event:maya-adam:language`.
 
+## Design and motion
+
+A night-sky invitation: a quiet CSS star field, champagne corner frames that draw in around the opening photograph, letter-tracked names and a header that stays transparent over the photo until the page scrolls. The schedule is a "constellation" whose line draws across on desktop, the venue photo settles into place, the gallery becomes an editorial mosaic, and the RSVP sits in a double-framed card. On phones the menu opens as a full-screen night panel. Every animation is switched off when the visitor prefers reduced motion; the content stays fully visible.
+
 ## Stack
 
 React and React DOM, built with Vite, with Tailwind CSS as the base and Lucide React for icons. The fonts are self-hosted under the SIL Open Font License: Bodoni Moda (headings), Manrope (text) and Noto Naskh Arabic (Arabic). Their licence files are in `public/fonts/`.
